@@ -1,0 +1,42 @@
+{
+  "operations": [
+    {
+      "action": "create",
+      "id": "incident-a",
+      "steps": [
+        "backup-verified",
+        "service-restored",
+        "health-verified"
+      ]
+    },
+    {
+      "action": "approve",
+      "id": "incident-a",
+      "at": 1
+    },
+    {
+      "action": "record",
+      "id": "incident-a",
+      "step": "backup-verified",
+      "at": 2,
+      "evidence": "Synthetic backup check"
+    },
+    {
+      "action": "record",
+      "id": "incident-a",
+      "step": "service-restored",
+      "at": 3,
+      "evidence": "Synthetic restoration check"
+    },
+    {
+      "action": "record",
+      "id": "incident-a",
+      "step": "health-verified",
+      "at": 4,
+      "evidence": "Synthetic health check"
+    },
+    {
+      "action": "list"
+    }
+  ]
+}

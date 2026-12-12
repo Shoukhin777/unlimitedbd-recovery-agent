@@ -1,0 +1,18 @@
+# UnlimitedBD Recovery Agent
+
+> Track operator-approved recovery runbooks as durable incident workflows with ordered evidence, blocked transitions and completion gates.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Local SQLite state path and explicit create, approve, record, abort and list operations.
+
+Outputs: Recovery workflow stage and evidence records for each completed checkpoint.
+
+Limits: This agent records and validates recovery progress; it cannot perform recovery, execute commands, restart services or independently validate evidence. Approval is supplied by the operator; no authentication or production fencing.
